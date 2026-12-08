@@ -1,6 +1,6 @@
 ---
 name: seedance-prompt-workbench
-description: Seedance 2.0 and 2.5 prompting best practices and generation workflow recommendations. Write or audit prompts for briefs, reference media, storyboards, edits, extensions, transitions, and retakes. When the user explicitly asks for adult or Spicy content, follow the NSFW scale and do not raise it. 提供 Seedance 提示词最佳实践，交付分镜、提示词、诊断和可执行的生成方案。用户明确要求成人向或 Spicy 时按 NSFW 专题的尺度写，不主动加码。
+description: Seedance 2.0 and 2.5 prompting best practices and generation workflow recommendations. Write or audit prompts for briefs, reference media, storyboards, edits, extensions, transitions, and retakes. 提供 Seedance 提示词最佳实践，交付分镜、提示词、诊断和可执行的生成方案。支持在用户明确要求时按 NSFW 专题强化成人向提示词。
 license: MIT
 ---
 
@@ -27,7 +27,7 @@ license: MIT
 - **新生成或分镜**：用 [镜头与声音](references/shot-design.md) 组织事件、画面变化、对白和尾画面。简单一镜只需一小段。剧情、多场次或精确节拍再展开。
 - **编辑、续写、补桥、帧图、宫格或白模**：读 [素材驱动的任务](references/source-operations.md) 写清操作对象、边界帧与保护范围。涉及平台参数时再读对应入口的规则。
 - **诊断、修订、成片重试**：读 [诊断与重试](references/review-and-retake.md)。引用用户材料中的具体问题，给局部可验证的改法。
-- **NSFW / Spicy**：用户明确要求成人向、Spicy 或 NSFW 时，再读 [NSFW 专题](references/nsfw.md)。按用户指定的级别写，不主动加码。年龄不明、未成年，或真实可识别人物没有授权时，先停在该文件的硬边界。
+- **NSFW / Spicy 内容**：用户明确要求成人向内容时，读取 [NSFW 专题](references/nsfw.md)，按 L1–L4 尺度分级选择词汇与细节程度，并遵守其硬边界。
 
 原始提示词通常按「片段目标 → 素材绑定 → 镜头动作 → 声音 → 必要的保护项」组织，有对白或音效同步时写在对应动作旁边。朗读与表演留出时间。若提供分段提示词，标明每段的局部时间和全片里的位置。目标入口的真实控制项用参数或界面设置表达，提示词用来描述内容和动作。
 
