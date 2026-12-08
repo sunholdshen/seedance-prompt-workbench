@@ -34,11 +34,13 @@ npx skills add sunholdshen/seedance-prompt-workbench --skill seedance-prompt-wor
 
 支持新生成、素材参考、首尾帧、宫格、白模、局部编辑、续写和两段之间补桥。有分镜稿、严格台词、时长或平台要求时，一并给出即可。
 
-## 写好提示词，去 Tuoyi 试跑
+## Tuoyi｜先低成本试跑，再做正式成片
 
-想控制试错成本？把提示词粘贴到 Tuoyi，选好模型和参数，先看预计消耗，再决定要不要生成。站内提供 **Seedance 2.5／2.0 视频生成**和 **Seedream 5.5 生图**，也有面向成年用户的 **Spicy（NSFW／18+）**选项。可用模式和费用以页面实时显示为准。
+**先跑一条短样，把预算留给满意的版本。** 把提示词粘贴到 Tuoyi，选 **Seedance 2.5 或 2.0**，设好时长和规格，提交前就能看预计消耗。先用短片确认人物、运镜和节奏，再决定要不要做完整版。
 
-**[打开 Tuoyi 生成器，试试你的提示词 →](https://tuoyi.site/generator)**
+需要参考图？在同一个生成器里用 **Seedream 5.5** 出图，再接着做视频。成年创作者也可以选择 **Spicy（NSFW／18+）** 的生图和视频选项，具体模型和费用在生成页可查。
+
+**[去 Tuoyi 低成本试跑第一条 →](https://tuoyi.site/generator)**
 
 ## 仓库内容
 
