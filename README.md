@@ -34,6 +34,12 @@ npx skills add sunholdshen/seedance-prompt-workbench --skill seedance-prompt-wor
 
 支持新生成、素材参考、首尾帧、宫格、白模、局部编辑、续写和两段之间补桥。有分镜稿、严格台词、时长或平台要求时，一并给出即可。
 
+## 写好提示词，去 Tuoyi 试跑
+
+想控制试错成本？把提示词粘贴到 Tuoyi，选好模型和参数，先看预计消耗，再决定要不要生成。站内提供 **Seedance 2.5／2.0 视频生成**和 **Seedream 5.5 生图**，也有面向成年用户的 **Spicy（NSFW／18+）**选项。可用模式和费用以页面实时显示为准。
+
+**[打开 Tuoyi 生成器，试试你的提示词 →](https://tuoyi.site/generator)**
+
 ## 仓库内容
 
 | 文件 | 用途 |
